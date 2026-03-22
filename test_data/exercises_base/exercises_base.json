@@ -1,0 +1,22 @@
+{
+  "exercises": [
+    {
+      "name": "Sentadilla Goblet",
+      "description": "La sentadilla goblet es una excelente progresión hacia la sentadilla completa. Utiliza un peso externo sostenido en el pecho para mejorar la postura y el movimiento.",
+      "video_url": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
+      "steps": "Paso 1: De pie con los pies al ancho de hombros\nPaso 2: Sostén una pesa o kettlebell con las manos en el pecho\nPaso 3: Baja las caderas hacia atrás y hacia abajo\nPaso 4: Mantén el pecho elevado y las rodillas por encima de los tobillos\nPaso 5: Desciende hasta que los muslos estén paralelos al suelo\nPaso 6: Empuja a través de los talones para volver a la posición inicial"
+    },
+    {
+      "name": "Peso Muerto Rumano",
+      "description": "El peso muerto rumano es un ejercicio fundamental para desarrollar la cadena posterior. Enfatiza los isquiotibiales y la espalda baja con un rango de movimiento mayor que el peso muerto convencional.",
+      "video_url": "https://www.youtube.com/watch?v=EyRD99oYVD8",
+      "steps": "Paso 1: De pie con los pies al ancho de hombros\nPaso 2: Sostén una barra o mancuernas a la altura de los muslos\nPaso 3: Inclina las caderas hacia adelante manteniendo la espalda recta\nPaso 4: Siente el estiramiento en los isquiotibiales\nPaso 5: Empuja las caderas hacia adelante para volver a la posición inicial"
+    },
+    {
+      "name": "Flexiones",
+      "description": "Las flexiones son un ejercicio de peso corporal clásico que fortalece el pecho, hombros y tríceps. Pueden ser modificadas para diferentes niveles de dificultad.",
+      "video_url": null,
+      "steps": "Paso 1: Posición de tabla con manos al ancho de hombros\nPaso 2: Baja el cuerpo doblando los codos\nPaso 3: Los codos deben estar a 45 grados del cuerpo\nPaso 4: Baja hasta que el pecho casi toque el suelo\nPaso 5: Empuja de vuelta a la posición inicial"
+    }
+  ]
+}
